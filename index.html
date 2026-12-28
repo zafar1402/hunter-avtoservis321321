@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HUNTER AVTOSERVIS — 3D развал-схождение и автосервис 24/7 в Сергели</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo">
+        <span class="logo__mark">H</span>
+        <span class="logo__text">
+          <strong>HUNTER</strong>
+          <small>AVTOSERVIS</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Навигация">
+        <a href="#services" data-i18n="nav_services">Услуги</a>
+        <a href="#advantages" data-i18n="nav_advantages">Преимущества</a>
+        <a href="#contacts" data-i18n="nav_contacts">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang-switch" role="group" aria-label="Выбор языка">
+          <button type="button" class="lang-btn active" data-lang="ru">RU</button>
+          <span class="lang-sep">|</span>
+          <button type="button" class="lang-btn" data-lang="uz">UZ</button>
+        </div>
+        <a href="tel:+998977456141" class="btn btn--primary btn--sm" data-i18n="btn_call">Позвонить</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="top" class="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__overlay"></div>
+    <div class="container hero__content">
+      <div class="status-badge reveal">
+        <span class="status-dot"></span>
+        <span data-i18n="hero_badge">Работаем 24/7 • Сергелийский филиал</span>
+      </div>
+
+      <h1 class="hero__title reveal" data-i18n="hero_title">
+        3D РАЗВАЛ-СХОЖДЕНИЕ <span class="accent">HUNTER</span> И АВТОСЕРВИС
+      </h1>
+
+      <p class="hero__subtitle reveal" data-i18n="hero_subtitle">
+        100% гарантия точности, компьютерная диагностика, чистка форсунок, прошивка и ГБО Евро-4. Ташкент, ул. Янги Сергели, 14.
+      </p>
+
+      <div class="hero__buttons reveal">
+        <a href="tel:+998977456141" class="btn btn--primary btn--lg" data-i18n="hero_call">Позвонить сейчас</a>
+        <button type="button" class="btn btn--outline btn--lg js-open-map" data-i18n="hero_route">Построить маршрут</button>
+        <a href="https://t.me/hunter_avtoservis" target="_blank" rel="noopener noreferrer" class="btn btn--ghost btn--lg" data-i18n="hero_tg">Telegram</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADVANTAGES -->
+  <section id="advantages" class="section section--alt">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="eyebrow" data-i18n="adv_eyebrow">Почему выбирают нас</span>
+        <h2 class="section__title" data-i18n="adv_title">Точность, скорость и гарантия</h2>
+      </div>
+
+      <div class="adv-grid">
+        <div class="adv-card reveal">
+          <div class="adv-card__num">24/7</div>
+          <h3 data-i18n="adv_1_title">Круглосуточно</h3>
+          <p data-i18n="adv_1_desc">Принимаем автомобили днём и ночью без выходных.</p>
+        </div>
+        <div class="adv-card reveal">
+          <div class="adv-card__num">4.5★</div>
+          <h3 data-i18n="adv_2_title">Высокий рейтинг</h3>
+          <p data-i18n="adv_2_desc">Проверенная репутация среди автовладельцев Сергели.</p>
+        </div>
+        <div class="adv-card reveal">
+          <div class="adv-card__num">100%</div>
+          <h3 data-i18n="adv_3_title">Гарантия на работу</h3>
+          <p data-i18n="adv_3_desc">Современный стенд Hunter Engineering Company.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="eyebrow" data-i18n="srv_eyebrow">Наши услуги</span>
+        <h2 class="section__title" data-i18n="srv_title">Что мы делаем</h2>
+      </div>
+
+      <div class="services-ledger">
+        <article class="service-row reveal">
+          <span class="service-row__num">01</span>
+          <div class="service-row__body">
+            <h3 data-i18n="srv_1_title">3D развал-схождение Hunter</h3>
+            <p data-i18n="srv_1_desc">Точная регулировка углов установки колёс на стенде Hunter с гарантией результата.</p>
+          </div>
+        </article>
+
+        <article class="service-row reveal">
+          <span class="service-row__num">02</span>
+          <div class="service-row__body">
+            <h3 data-i18n="srv_2_title">Компьютерная диагностика</h3>
+            <p data-i18n="srv_2_desc">Поиск и сброс ошибок двигателя, датчиков, ABS и электронных систем автомобиля.</p>
+          </div>
+        </article>
+
+        <article class="service-row reveal">
+          <span class="service-row__num">03</span>
+          <div class="service-row__body">
+            <h3 data-i18n="srv_3_title">Чистка форсунок</h3>
+            <p data-i18n="srv_3_desc">Восстановление ровного распыла топлива, снижение расхода и стабильная работа мотора.</p>
+          </div>
+        </article>
+
+        <article class="service-row reveal">
+          <span class="service-row__num">04</span>
+          <div class="service-row__body">
+            <h3 data-i18n="srv_4_title">Прошивка и чип-тюнинг</h3>
+            <p data-i18n="srv_4_desc">Оптимизация работы ЭБУ, улучшение динамики и отклика педали газа.</p>
+          </div>
+        </article>
+
+        <article class="service-row reveal">
+          <span class="service-row__num">05</span>
+          <div class="service-row__body">
+            <h3 data-i18n="srv_5_title">ГБО Евро-4</h3>
+            <p data-i18n="srv_5_desc">Диагностика, настройка и обслуживание газобаллонного оборудования Евро-4.</p>
+          </div>
+        </article>
+
+        <article class="service-row reveal">
+          <span class="service-row__num">06</span>
+          <div class="service-row__body">
+            <h3 data-i18n="srv_6_title">Ходовая часть и ремонт</h3>
+            <p data-i18n="srv_6_desc">Осмотр, замена расходников и мелкий ремонт подвески для уверенной езды.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTS -->
+  <section id="contacts" class="section section--alt">
+    <div class="container contacts-grid">
+      <div class="contacts-info reveal">
+        <span class="eyebrow" data-i18n="cnt_eyebrow">Контакты</span>
+        <h2 class="section__title" data-i18n="cnt_title">Приезжайте в любой удобный момент</h2>
+
+        <div class="contact-item">
+          <span class="contact-label" data-i18n="cnt_addr_label">Адрес</span>
+          <p class="contact-value" data-i18n="cnt_addr_val">Ташкент, Сергелийский район, ул. Янги Сергели, 14</p>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-label" data-i18n="cnt_phone_label">Телефон 24/7</span>
+          <div class="phone-row">
+            <a href="tel:+998977456141" class="contact-value contact-link">+998 97 745 61 41</a>
+            <button type="button" class="btn-copy" id="copyPhoneBtn" data-i18n="btn_copy">Копировать</button>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <span class="contact-label">Telegram</span>
+          <a href="https://t.me/hunter_avtoservis" target="_blank" rel="noopener noreferrer" class="contact-value contact-link">@hunter_avtoservis</a>
+        </div>
+
+        <div class="contacts-buttons">
+          <a href="tel:+998977456141" class="btn btn--primary" data-i18n="hero_call">Позвонить сейчас</a>
+          <button type="button" class="btn btn--outline js-open-map" data-i18n="hero_route">Построить маршрут</button>
+        </div>
+      </div>
+
+      <div class="contacts-card reveal">
+        <div class="contacts-card__bg"></div>
+        <div class="contacts-card__overlay">
+          <span class="status-badge">
+            <span class="status-dot"></span>
+            <span data-i18n="card_status">Открыто 24/7</span>
+          </span>
+          <h3 data-i18n="card_title">Сергелийский филиал</h3>
+          <p data-i18n="card_desc">Удобный заезд прямо с улицы Янги Сергели. Выберите навигатор для быстрого маршрута:</p>
+          <button type="button" class="btn btn--primary js-open-map" data-i18n="hero_route">Построить маршрут</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> HUNTER AVTOSERVIS</p>
+      <p data-i18n="footer_loc">Ташкент, ул. Янги Сергели, 14</p>
+    </div>
+  </footer>
+
+  <!-- MOBILE STICKY BAR -->
+  <div class="mobile-bar">
+    <a href="tel:+998977456141" class="btn btn--primary" data-i18n="mob_call">Позвонить 24/7</a>
+    <button type="button" class="btn btn--outline js-open-map" data-i18n="mob_route">Маршрут</button>
+  </div>
+
+  <!-- MAP MODAL -->
+  <div class="modal" id="mapModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal__backdrop" id="mapBackdrop"></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" id="mapClose" aria-label="Закрыть">&times;</button>
+      <h3 class="modal__title" data-i18n="modal_title">Выберите навигатор</h3>
+      <p class="modal__desc" data-i18n="modal_desc">Ташкент, ул. Янги Сергели, 14 — Hunter Avtoservis</p>
+      <div class="modal__actions">
+        <a href="https://yandex.uz/maps/org/automed/59693918120/" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--full" data-i18n="modal_yandex">Открыть в Яндекс Картах</a>
+        <a id="googleMapsLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--full" data-i18n="modal_google">Открыть в Google Картах</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
